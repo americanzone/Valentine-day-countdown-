@@ -1,0 +1,6 @@
+{
+  "name": "Valentine’s Day Countdown",
+  "description": "A live editorial countdown to February 14 with local timezone tracking, romantic planning milestones, curated date ideas, and printable love notes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
