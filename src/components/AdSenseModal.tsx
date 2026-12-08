@@ -66,7 +66,7 @@ export function AdSenseModal({
               Google AdSense Configuration
             </h2>
             <p className="mt-1 text-sm text-[#6b3c49] dark:text-[#d6aeb7]">
-              Publisher ID <span className="font-mono-tabular font-medium">{ADSENSE_CLIENT_ID}</span> is active in the document head.
+              Publisher ID <span className="font-mono-tabular font-medium">{ADSENSE_CLIENT_ID}</span> and <span className="font-mono-tabular font-medium">/ads.txt</span> are configured for <span className="font-medium">americanzone.github.io</span>.
             </p>
           </div>
           <button
